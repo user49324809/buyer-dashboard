@@ -358,6 +358,73 @@ h1 { margin-bottom: 5px; color: #1d2b37; font-family: "Segoe UI", -apple-system,
   .scenario-number { font-size: 7px; }
 }
 
+/* Keep the process timeline alongside the status on wide screens. */
+.status-card { grid-template-columns: minmax(0, 1.1fr) 1px minmax(0, .9fr); gap: 22px; }
+.status-main { padding-right: 0; }
+.status-divider { margin: 0; }
+.progress-step { width: 70px; }
+.step-marker { width: 30px; height: 30px; font-size: 10px; }
+.progress-connector { margin-top: 15px; }
+
+/* Make the information readable at ordinary desktop and mobile zoom. */
+.nav-link, .topbar-location { font-size: 13px; }
+.side-caption, .workspace-copy small, .sidebar-foot, .topbar-actions { font-size: 11px; }
+.heading-subtitle { color: #64757b; font-size: 13px; }
+.copy-order, .scenario-button { font-size: 12px; }
+.scenario-label, .scenario-hint { font-size: 10px; }
+.status-overline, .metric-label, .panel-kicker { color: #687b7e; font-size: 10px; }
+.status-heading-row h2 { font-size: 19px; }
+.status-pill { font-size: 11px; }
+.status-message { color: #52666d; font-size: 13px; }
+.status-next { color: #62747a; font-size: 12px; }
+.step-label, .progress-caption { color: #63767c; font-size: 11px; }
+.metric-foot { color: #6f7f84; font-size: 11px; }
+.metric-value { font-size: 25px; }
+.metric-payment-value { font-size: 19px; }
+.panel-header h2, .payer-title-row h2, .invoice-card h2 { font-size: 18px; }
+.panel-subtitle, .search-field input, .filter-button { color: #62747a; font-size: 12px; }
+.search-field { height: 36px; }
+.filter-button { padding: 6px 9px; }
+.items-table th { color: #65777b; font-size: 10px; letter-spacing: .06em; }
+.items-table td { font-size: 12px; }
+.item-client { color: #30464e; font-size: 13px; }
+.supplier-copy { color: #5f7278; font-size: 11px; }
+.supplier-sku { color: #78868a; font-size: 10px; }
+.supplier-pending, .quantity-value { font-size: 11px; }
+.eta-cell { color: #65777e !important; font-size: 11px !important; }
+.table-footer { color: #697e82; font-size: 11px; }
+.invoice-ready, .invoice-number, .invoice-amount-block span { font-size: 10px; }
+.invoice-amount-block strong { font-size: 20px; }
+.download-button { min-height: 44px; font-size: 13px; }
+.pdf-label { font-size: 10px; }
+.invoice-caveat p, .payer-warning { font-size: 11px; }
+.payer-company strong, .help-card strong { font-size: 12px; }
+.payer-company small, .payer-details dt, .payer-details dd, .help-card p, .page-footer { font-size: 11px; }
+.payer-details dt { color: #718187; }
+
+@media (max-width: 1100px) {
+  .status-card { grid-template-columns: 1fr; gap: 16px; }
+  .status-divider { width: 100%; min-height: 1px; }
+}
+
+@media (max-width: 700px) {
+  .topbar-location { font-size: 12px; }
+  .scenario-button { font-size: 11px; }
+  .scenario-number { display: none; }
+  .status-heading-row { flex-wrap: wrap; }
+  .status-heading-row h2 { font-size: 17px; }
+  .status-pill { font-size: 10px; }
+  .status-message, .status-next { margin-left: 0; }
+  .status-message { font-size: 13px; }
+  .progress-step { width: 60px; }
+  .step-label { font-size: 10px; }
+  .metric-value { font-size: 23px; }
+  .metric-payment-value { font-size: 18px; }
+  .items-table td[data-label]:not(.item-cell)::before { color: #65777b; font-size: 10px; }
+  .item-client { font-size: 14px; }
+  .supplier-copy { font-size: 12px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
